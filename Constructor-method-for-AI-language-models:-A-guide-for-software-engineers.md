@@ -1,3 +1,5 @@
+First of all, there are important points always to be kept in mind in the article: [The empty brain—Your brain does not process information, retrieve knowledge or store memories. In short: your brain is not a computer](https://aeon.co/essays/your-brain-does-not-process-information-and-it-is-not-a-computer).
+
 The best tinned history, fortified with technical substance, that I've found for Open-Source LLMs are by Cameron Wolfe:
 
 * ["History of Open-Source LLMs: Early Days" (Part One)](https://cameronrwolfe.substack.com/p/the-history-of-open-source-llms-early)
